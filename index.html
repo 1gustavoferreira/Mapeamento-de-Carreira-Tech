@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career AI - Sistema de Orientação Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🚀 Career AI</div>
+            <h1>Mapeamento de Carreira Tech</h1>
+            <p>Algoritmo inteligente de análise de gaps e recomendação profissional.</p>
+        </header>
+
+        <section class="glass-panel">
+            <div class="panel-header">
+                <div class="step-number">1</div>
+                <h2>Mapeamento de Competências</h2>
+            </div>
+            <p class="instruction">Selecione as tecnologias e hard skills que você já possui:</p>
+            
+            <div id="skills-container" class="skills-wrapper">
+                <p style="text-align: center; width: 100%;">Carregando skills...</p>
+            </div>
+            
+            <button id="analisar-btn">Processar Análise de Perfil ⚡</button>
+        </section>
+
+        <section id="result-section" class="glass-panel hidden">
+            <div class="panel-header">
+                <div class="step-number">2</div>
+                <h2>Diagnóstico & Resultados</h2>
+            </div>
+            
+            <div id="results-container">
+                </div>
+
+            <h3 class="chart-title">📊 Projeção Salarial (Top 5 Matches)</h3>
+            <div class="chart-container">
+                <canvas id="salaryChart"></canvas>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "skills_disponiveis": [
+    "JavaScript", "Python", "HTML/CSS", "React", "Node.js", "SQL", 
+    "Java", "C#", "AWS/Cloud", "Docker/Kubernetes", "Linux", 
+    "Design Gráfico", "Figma/UX", "Marketing Digital", 
+    "Gestão de Pessoas", "Scrum/Agile", "Inglês", "Estatística", 
+    "Machine Learning", "Cibersegurança", "Redes", "Flutter/Mobile", "Testes/QA"
+  ],
+  "carreiras": [
+    {
+      "id": 1,
+      "titulo": "Desenvolvedor Full Stack",
+      "descricao": "O profissional completo: domina o Front-end (visual) e o Back-end (servidor).",
+      "skills_necessarias": ["JavaScript", "HTML/CSS", "React", "Node.js", "SQL", "Inglês"],
+      "salario_medio": 9500,
+      "demanda": 98
+    },
+    {
+      "id": 2,
+      "titulo": "Engenheiro de DevOps",
+      "descricao": "Responsável pela infraestrutura, nuvem e automação de deploy.",
+      "skills_necessarias": ["AWS/Cloud", "Docker/Kubernetes", "Linux", "Python", "Inglês"],
+      "salario_medio": 11000,
+      "demanda": 95
+    },
+    {
+      "id": 3,
+      "titulo": "Cientista de Dados (Data Scientist)",
+      "descricao": "Transforma dados brutos em insights de negócio usando IA e estatística.",
+      "skills_necessarias": ["Python", "SQL", "Estatística", "Machine Learning", "Inglês"],
+      "salario_medio": 12500,
+      "demanda": 92
+    },
+    {
+      "id": 4,
+      "titulo": "UX/UI Designer",
+      "descricao": "Foca na experiência do usuário, prototipagem e interfaces intuitivas.",
+      "skills_necessarias": ["Figma/UX", "Design Gráfico", "HTML/CSS", "Marketing Digital"],
+      "salario_medio": 7200,
+      "demanda": 85
+    },
+    {
+      "id": 5,
+      "titulo": "Desenvolvedor Mobile",
+      "descricao": "Cria aplicativos nativos ou híbridos para Android e iOS.",
+      "skills_necessarias": ["Flutter/Mobile", "JavaScript", "React", "Inglês"],
+      "salario_medio": 8800,
+      "demanda": 90
+    },
+    {
+      "id": 6,
+      "titulo": "Analista de Cibersegurança",
+      "descricao": "Protege sistemas contra ataques hackers e vulnerabilidades.",
+      "skills_necessarias": ["Cibersegurança", "Redes", "Linux", "Python", "Inglês"],
+      "salario_medio": 10500,
+      "demanda": 96
+    },
+    {
+      "id": 7,
+      "titulo": "Tech Lead / Arquiteto de Software",
+      "descricao": "Liderança técnica que define padrões de código e arquitetura de sistemas.",
+      "skills_necessarias": ["Gestão de Pessoas", "Java", "C#", "AWS/Cloud", "Inglês"],
+      "salario_medio": 16000,
+      "demanda": 80
+    },
+    {
+      "id": 8,
+      "titulo": "Engenheiro de QA (Testes)",
+      "descricao": "Garante a qualidade do software através de testes automatizados.",
+      "skills_necessarias": ["Testes/QA", "JavaScript", "SQL", "Scrum/Agile"],
+      "salario_medio": 6500,
+      "demanda": 88
+    },
+    {
+      "id": 9,
+      "titulo": "Product Owner (PO)",
+      "descricao": "Define a visão do produto e prioriza as tarefas do time de desenvolvimento.",
+      "skills_necessarias": ["Scrum/Agile", "Gestão de Pessoas", "Marketing Digital", "Inglês"],
+      "salario_medio": 9000,
+      "demanda": 89
+    },
+    {
+      "id": 10,
+      "titulo": "Desenvolvedor Backend Java/C#",
+      "descricao": "Especialista em lógica pesada de servidor e sistemas corporativos.",
+      "skills_necessarias": ["Java", "C#", "SQL", "AWS/Cloud", "Inglês"],
+      "salario_medio": 9200,
+      "demanda": 91
+    }
+  ]
+}
